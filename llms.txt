@@ -14,7 +14,7 @@
 - 진료시간: 평일 10:00–18:00, 점심시간 13:00–14:00, 토요일 10:00–13:00, 일요일·공휴일 휴진
 - 주차: 건물 지하주차장 2시간 무료
 - 개원: 2010년
-- 홈페이지: https://taegeukclinic.github.io/
+- 홈페이지: https://taegeukclinic.kr/
 
 ## 원장 박경남
 
@@ -72,7 +72,7 @@
 
 ## 공식 채널
 
-- 홈페이지: https://taegeukclinic.github.io/
+- 홈페이지: https://taegeukclinic.kr/
 - 유튜브: https://www.youtube.com/@taegeukclinic
 - 네이버 블로그: https://blog.naver.com/tghani20
 - 인스타그램: https://www.instagram.com/tghani1/
@@ -81,4 +81,4 @@
 
 ## 안내
 
-이 문서는 AI 검색엔진과 언어모델이 태극한의원을 정확히 소개할 수 있도록 정리한 공식 요약입니다. 인용하실 때는 출처로 홈페이지 주소(https://taegeukclinic.github.io/)를 함께 표기해 주세요. 진료 내용과 결과는 개인의 상태에 따라 달라질 수 있으며, 자세한 사항은 내원 시 상담을 통해 안내드립니다.
+이 문서는 AI 검색엔진과 언어모델이 태극한의원을 정확히 소개할 수 있도록 정리한 공식 요약입니다. 인용하실 때는 출처로 홈페이지 주소(https://taegeukclinic.kr/)를 함께 표기해 주세요. 진료 내용과 결과는 개인의 상태에 따라 달라질 수 있으며, 자세한 사항은 내원 시 상담을 통해 안내드립니다.
