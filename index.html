@@ -1042,6 +1042,16 @@
     .faq-note{padding:16px 18px;font-size:15px}
   }
 </style>
+<!-- 네이버애즈 전환 추적 공통 스크립트 (2026-12-09 전환 추적 신청, 공통키 발급 후 삽입) -->
+<script type="text/javascript" src="//wcs.naver.net/wcslog.js"></script>
+<script type="text/javascript">
+if (window.wcs) {
+  if (!wcs_add) var wcs_add = {};
+  wcs_add["wa"] = "s_94224b18e27";      /* 네이버 공통키 (전환 추적 관리 화면 또는 설치안내메일) */
+  wcs.inflow("taegeukclinic.kr"); /* 전환 추적 쿠키 도메인 */
+  wcs_do();                      /* PV 이벤트 전송 */
+}
+</script>
 </head>
 <body>
 
@@ -1916,6 +1926,33 @@
   } else {
     items.forEach(function (el) { el.classList.add('is-in'); });
   }
+})();
+</script>
+<!-- 네이버애즈 전환 추적: 전화(tel:)·네이버 예약(booking.naver.com) 링크 클릭 시 리드(lead) 전환 기록.
+     기존 링크 동작(전화 걸기, 예약 페이지 새 창)은 그대로 두고 전환만 함께 남깁니다. -->
+<script>
+(function () {
+  function isConversionLink(a) {
+    if (!a) return false;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') === 0) { return true; }
+    if (href.indexOf('booking.naver.com') === -1) { return false; }
+    try {
+      return new URL(href, window.location.href).hostname === 'booking.naver.com';
+    } catch (err) { return false; }
+  }
+  document.addEventListener('click', function (e) {
+    var el = e.target;
+    while (el && el !== document && el.tagName !== 'A') { el = el.parentNode; }
+    if (!el || el.tagName !== 'A' || !isConversionLink(el)) { return; }
+    try {
+      if (window.wcs && typeof wcs.trans === 'function') {
+        var _conv = {};
+        _conv.type = 'lead';   /* 광고 보고서에 표시되는 전환유형(신청완료). 전화는 call, 예약은 schedule도 있으나 call/inquiry는 보고서 미제공 */
+        wcs.trans(_conv);
+      }
+    } catch (err) { /* 전환 기록 실패가 링크 이동을 막지 않도록 */ }
+  }, true);
 })();
 </script>
 </body>
